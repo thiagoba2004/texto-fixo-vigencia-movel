@@ -1,5 +1,13 @@
 # Histórico de mudanças
 
+## 2026-12-25 — Aprovação e implementação da TFVM-PGAC 0.1.0
+
+- Registrados retrospectivamente o depósito da política e nota técnica (commit `cb2d2c1`) e da revisão científica 0.2.0 (commit `3c375b2`).
+- Registrada aprovação expressa vinculada ao SHA-256 da política e aceitação de risco AUD-027 e AUD-029; promovida a redação sem alteração de bytes.
+- Criado REC, com proveniência humana/IA, condição de auditoria, eventos e decisão condicional de historicização de 0.2.0.
+- Substituída a pasta científica `vigência/` por `referência-atual/`; preservada a nota antiga no commit de origem. Atualizados índices e projeção normativa. Nota técnica preservada fora da classificação normativa.
+- Nenhuma nova referência científica reconhecida; nenhuma configuração de segurança alterada.
+
 ## 2026-12-25 — Aprovação das normas candidatas
 
 - Registrada a aprovação expressa “Aprovo.” das instruções v1.1.0 e da política de governança documental v0.1.0.

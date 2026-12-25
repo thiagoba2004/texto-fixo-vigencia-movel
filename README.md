@@ -13,11 +13,20 @@ O texto aprovado constitui um registro histórico preservável; seu estado norma
 - [Política de governança documental v0.1.0](10-governanca/vigente/POLITICA-GOVERNANCA-DOCUMENTAL-v0.1.0.md): aprovada em 2026-12-25, vigente. O texto conserva sua redação original, inclusive as referências à condição de proposta; o evento de aprovação é registrado externamente.
 - [Histórico de mudanças](CHANGELOG.md): evolução registrada do acervo.
 
+- [TFVM-PGAC 0.1.0](10-governanca/vigente/TFVM-PGAC-v0.1.0.md): aprovada em 25/12/2026; riscos AUD-027 e AUD-029 aceitos, sem encerramento técnico.
+- [Nota técnica da redação](10-governanca/TFVM-PGAC-v0.1.0-nota-tecnica.md): documento auxiliar histórico da submissão.
+- [Registro de Estado Científico](00-documento-fundador/REGISTRO-ESTADO-CIENTIFICO.md): condições documentais, proveniência, evidências e auditoria.
+- [TFVM-FUND 0.2.0](00-documento-fundador/candidata/TEXTO-FIXO-VIGENCIA-MOVEL-v0.2.0-candidata.md): candidata não reconhecida, com pendências de auditoria.
+- [Referência atual](00-documento-fundador/referência-atual/): nenhuma redação reconhecida expressamente.
+- [Histórico científico](00-documento-fundador/histórico/).
+
 ## Organização e escopo
+
+O acervo científico distingue `candidata/`, `referência-atual/` e `histórico/`, nos termos da TFVM-PGAC. A fonte originária permanece em caminho estável. A antiga pasta `vigência/` foi substituída por `referência-atual/`, sem atribuir vigência jurídica a textos científicos.
 
 A estrutura é constituída por necessidade documental real, não por antecipação de pastas temáticas. As coleções que contenham atos normativos internos possuem as subpastas `candidata/`, `vigente/` e `histórico/`. A localização auxilia a consulta; o registro de estado e a decisão competente fundamentam a classificação normativa. O documento fundador é fonte científica, não uma norma sujeita a revogação.
 
-A aprovação de uma versão fixa seu texto; mudanças posteriores de estado devem ser registradas externamente, sem adulterar esse texto. O registro Git preserva a evolução técnica, mas não constitui aprovação por si só.
+A fixação de uma redação preserva sua identidade; a aprovação ou o reconhecimento é decisão externa; mudanças posteriores de estado devem ser registradas externamente, sem adulterar esse texto. O registro Git preserva a evolução técnica, mas não constitui aprovação por si só.
 
 Este repositório é público. Não inserir conteúdo confidencial. As instruções do Projeto ChatGPT e o isolamento nativo da memória dependem também da configuração do próprio Projeto.
 
