@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 2026-12-25 — Reconhecimento de TFVM-FUND 0.3.0
+
+- Recebido relatório de auditoria nº 4, favorável com ressalvas; registrados C-0007 e C-0008 no REC.
+- Reconhecida expressamente pelo responsável a redação 0.3.0 como referência científica atual da família TFVM-FUND, para orientar o programa de pesquisa, sem declarar demonstrada a hipótese.
+- Transferida a redação de `candidata/` para `referência-atual/` sem alteração de bytes (blob `9d9bbccdaebe7e40dc6dbe071a1f871b6dd48560`; SHA-256 `64ce265135d32dcd7312bb0bc17a0ffd8e5d4aee78695893744477daec2343cc`). Preservadas a fonte originária e a 0.2.0 histórica.
+- Atualizados REC, índices e projeção corrente. Consolidada a classificação de 32 achados: 18 encerrados, 2 riscos aceitos e 12 abertos. AUD-003, AUD-017, AUD-031 e AUD-032 destinados à próxima revisão científica; nenhuma alteração de redação ou configuração de segurança.
+
 ## 2026-12-25 — Depósito de TFVM-FUND 0.3.0
 
 - Elaborada por ChatGPT após implementação da TFVM-PGAC. Depositada a redação 0.3.0, sem reconhecimento; registrada em TC-0001.
