@@ -1,5 +1,14 @@
 # Histórico de mudanças
 
+## 2026-12-25 — Aprovação das normas candidatas
+
+- Registrada a aprovação expressa “Aprovo.” das instruções v1.1.0 e da política de governança documental v0.1.0.
+- Promovidas as duas redações para vigente, com os mesmos blobs Git e sem edição do conteúdo.
+- Transferidas as instruções v1.0.0 para histórico por substituição, preservado o texto integral.
+- Acrescentados os eventos E-0004 a E-0006 ao registro normativo e atualizado o índice canônico.
+- Mantida a subpasta candidata por marcador técnico vazio; removido o marcador de histórico agora ocupado por documento real.
+- Não alteradas as configurações nativas do ChatGPT.
+
 ## 2026-12-25 — Constituição do acervo
 
 - Inicialização do repositório oficial e criação do índice de documentos canônicos.

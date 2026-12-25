@@ -7,10 +7,10 @@ O texto aprovado constitui um registro histórico preservável; seu estado norma
 ## Acervo canônico
 
 - [Documento fundador — transcrição textual](00-documento-fundador/TEXTO-FIXO-VIGENCIA-MOVEL.md): referência científica de origem, não ato normativo interno.
-- [Instruções da IA Especializada v1.0.0](10-governanca/vigente/INSTRUCOES.md): texto aprovado pelo responsável do Projeto na conversa de constituição.
-- [Instruções compactas v1.1.0-candidata](10-governanca/candidata/INSTRUCOES-v1.1.0-candidata.md): proposta de adequação ao limite de 8.000 caracteres, sem substituir a redação aprovada.
+- [Instruções da IA Especializada v1.1.0](10-governanca/vigente/INSTRUCOES.md): redação de 7.953 caracteres aprovada pelo responsável em 2026-12-25; substitui a v1.0.0.
+- [Instruções v1.0.0 — versão histórica](10-governanca/histórico/INSTRUCOES-v1.0.0.md): texto anterior preservado integralmente, sem vigência atual.
 - [Registro de estado normativo](10-governanca/REGISTRO-ESTADO-NORMATIVO.md): fonte de controle da aprovação, vigência e histórico dos documentos internos.
-- [Proposta de política de governança documental](10-governanca/candidata/POLITICA-GOVERNANCA-DOCUMENTAL-v0.1.0.md): candidata, sem força normativa enquanto não aprovada.
+- [Política de governança documental v0.1.0](10-governanca/vigente/POLITICA-GOVERNANCA-DOCUMENTAL-v0.1.0.md): aprovada em 2026-12-25, vigente. O texto conserva sua redação original, inclusive as referências à condição de proposta; o evento de aprovação é registrado externamente.
 - [Histórico de mudanças](CHANGELOG.md): evolução registrada do acervo.
 
 ## Organização e escopo
