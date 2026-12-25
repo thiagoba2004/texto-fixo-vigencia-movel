@@ -8,6 +8,7 @@ O texto aprovado constitui um registro histórico preservável; seu estado norma
 
 - [Documento fundador — transcrição textual](00-documento-fundador/TEXTO-FIXO-VIGENCIA-MOVEL.md): referência científica de origem, não ato normativo interno.
 - [Instruções da IA Especializada v1.0.0](10-governanca/vigente/INSTRUCOES.md): texto aprovado pelo responsável do Projeto na conversa de constituição.
+- [Instruções compactas v1.1.0-candidata](10-governanca/candidata/INSTRUCOES-v1.1.0-candidata.md): proposta de adequação ao limite de 8.000 caracteres, sem substituir a redação aprovada.
 - [Registro de estado normativo](10-governanca/REGISTRO-ESTADO-NORMATIVO.md): fonte de controle da aprovação, vigência e histórico dos documentos internos.
 - [Proposta de política de governança documental](10-governanca/candidata/POLITICA-GOVERNANCA-DOCUMENTAL-v0.1.0.md): candidata, sem força normativa enquanto não aprovada.
 - [Histórico de mudanças](CHANGELOG.md): evolução registrada do acervo.
