@@ -35,6 +35,10 @@ Lançamentos retrospectivos e contemporâneos: a data de registro é 2026-12-25 
 
 Extrato da manifestação do responsável recebida nesta conversa do Projeto em 25/12/2026: “Aprovo a TFVM-PGAC v0.1.0 (SHA-256 63c4f92fd344ba04cc8d1840ad4819777fbf6a252fb4abab5579825b45dd38f5) e autorizo sua implementação no GitHub, incluindo registros, pastas, README e CHANGELOG.” Complemento: “Assumo como risco aceito os AUD-027 e AUD-029, a tratar na próxima versão da política.” Fonte privada: conversa do Projeto; extrato registrado por ChatGPT; não é assinatura digital nem exportação autenticada da conversa. A deliberação também determina campo de auditoria no REC, historicização da v0.2.0 quando a v0.3.0 for depositada e autorização de elaboração e depósito da v0.3.0 sem consulta intermediária. Não reconhece a v0.3.0 como referência científica atual.
 
+## Complementação E-0011 — 2026-12-25
+
+Evento de complementação de E-0010: referência permanente ao [commit de implementação](https://github.com/thiagoba2004/texto-fixo-vigencia-movel/commit/73ca062b7389fda5f5746cc83f5cc05f36ad2d9a) e à [política no caminho vigente](https://github.com/thiagoba2004/texto-fixo-vigencia-movel/blob/73ca062b7389fda5f5746cc83f5cc05f36ad2d9a/10-governanca/vigente/TFVM-PGAC-v0.1.0.md). Autoridade: execução autorizada pelo responsável; registrador: ChatGPT; estado anterior e resultante: vigente; motivo: obter identificador do depósito após execução; tempo válido: implementação em 25/12/2026, posterior à aprovação; tempo de registro: 25/12/2026; sem inferir hora de decisão. Blob preservado, SHA-256 recalculado e conferido: `63c4f92fd344ba04cc8d1840ad4819777fbf6a252fb4abab5579825b45dd38f5`.
+
 ## Projeção atual
 
 - **Vigentes:** TFVM-INS 1.1.0, TFVM-GOV 0.1.0 e TFVM-PGAC 0.1.0 ([redação fixada](https://github.com/thiagoba2004/texto-fixo-vigencia-movel/blob/cb2d2c1b1b82bedeea31ff4a13e1a563a3b5f33f/10-governanca/candidata/TFVM-PGAC-v0.1.0.md), blob de E-0007; caminho atual `vigente/TFVM-PGAC-v0.1.0.md`).

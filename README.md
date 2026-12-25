@@ -16,7 +16,9 @@ O texto aprovado constitui um registro histórico preservável; seu estado norma
 - [TFVM-PGAC 0.1.0](10-governanca/vigente/TFVM-PGAC-v0.1.0.md): aprovada em 25/12/2026; riscos AUD-027 e AUD-029 aceitos, sem encerramento técnico.
 - [Nota técnica da redação](10-governanca/TFVM-PGAC-v0.1.0-nota-tecnica.md): documento auxiliar histórico da submissão.
 - [Registro de Estado Científico](00-documento-fundador/REGISTRO-ESTADO-CIENTIFICO.md): condições documentais, proveniência, evidências e auditoria.
-- [TFVM-FUND 0.2.0](00-documento-fundador/candidata/TEXTO-FIXO-VIGENCIA-MOVEL-v0.2.0-candidata.md): candidata não reconhecida, com pendências de auditoria.
+- [TFVM-FUND 0.3.0](00-documento-fundador/candidata/TEXTO-FIXO-VIGENCIA-MOVEL-v0.3.0.md): candidata, sem reconhecimento, auditoria independente pendente.
+- [TFVM-FUND 0.2.0](00-documento-fundador/histórico/TEXTO-FIXO-VIGENCIA-MOVEL-v0.2.0-candidata.md): histórica por sucessão de candidatas; conteúdo original preservado, com pendências de auditoria.
+- [Evidências da revisão 0.3.0](00-documento-fundador/evidências/v0.3.0/NOTA-REVISAO.md): matriz dos achados, protocolo e ensaio funcional.
 - [Referência atual](00-documento-fundador/referência-atual/): nenhuma redação reconhecida expressamente.
 - [Histórico científico](00-documento-fundador/histórico/).
 

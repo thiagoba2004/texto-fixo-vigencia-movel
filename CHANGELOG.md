@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 2026-12-25 — Depósito de TFVM-FUND 0.3.0
+
+- Elaborada por ChatGPT após implementação da TFVM-PGAC. Depositada a redação 0.3.0, sem reconhecimento; registrada em TC-0001.
+- Transferida 0.2.0 para histórico, preservados os bytes e nome, conforme decisão expressa; fonte originária intacta.
+- Depositados ensaio funcional (8/8) e matriz de tratamento; avaliação comparativa e revisão bibliográfica integral pendentes.
+- SHA-256 da 0.3.0: `64ce265135d32dcd7312bb0bc17a0ffd8e5d4aee78695893744477daec2343cc`. Nenhuma aprovação científica presumida.
+
 ## 2026-12-25 — Aprovação e implementação da TFVM-PGAC 0.1.0
 
 - Registrados retrospectivamente o depósito da política e nota técnica (commit `cb2d2c1`) e da revisão científica 0.2.0 (commit `3c375b2`).
